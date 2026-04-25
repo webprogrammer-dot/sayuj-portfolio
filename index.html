@@ -1,73 +1,306 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <title>Sayuj | Portfolio</title>
-  <style>
-    body {
-      font-family: Arial;
-      margin: 0;
-      padding: 0;
-      line-height: 1.6;
-    }
-    header {
-      background: #111;
-      color: white;
-      padding: 40px;
-      text-align: center;
-    }
-    section {
-      padding: 30px;
-      max-width: 800px;
-      margin: auto;
-    }
-    h2 {
-      border-bottom: 2px solid #ddd;
-      padding-bottom: 5px;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sayuj Sreeramdas - Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
 </head>
 <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="#home">Sayuj</a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
 
-<header>
-  <h1>Sayuj</h1>
-  <p>Aspiring M.Tech (DS/AI) | GATE Rank 616</p>
-</header>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="greeting">Hi, I'm</span>
+                    <span class="name">Sayuj Sreeramdas</span>
+                </h1>
+                <p class="hero-subtitle">Full-Stack Developer & AI Enthusiast</p>
+                <p class="hero-description">
+                    Turning creative ideas into digital reality through code. 
+                    Passionate about building innovative web applications and exploring 
+                    the frontiers of machine learning.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="./Removal-153.png" alt="Sayuj Sreeramdas">
+            </div>
+        </div>
+    </section>
 
-<section>
-  <h2>About</h2>
-  <p>
-    I am a B.Tech graduate with strong interest in Data Science and AI.
-    I have a solid foundation in probability, linear algebra, and problem solving.
-  </p>
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-description">
+                       I'm a passionate full-stack developer with a deep interest in artificial intelligence 
+                       and machine learning. I love creating elegant solutions to complex problems and bringing 
+                       ideas to life through code. With over 2 years of hands-on experience, I have worked on real-world 
+                       production systems and contributed to the development and maintenance of 300+ websites, focusing 
+                       on building scalable applications, optimizing performance, and delivering clean, responsive user 
+                       experiences with robust backend functionality.
+                    </p>
+                    <p class="about-description">
+                        Alongside development, I actively practice problem-solving and data structures, having solved 300+
+                        problems on platforms like LeetCode, which has strengthened my logical thinking and approach to complex 
+                        challenges. My journey in development has led me to work on diverse projects ranging from modern web applications 
+                        to AI-powered solutions, and I continuously strive to write clean, maintainable code while learning and adapting 
+                        to new technologies.
+                    </p>
+                   
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <!-- <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Skills & Technologies</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Frontend</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">HTML5</span>
+                        <span class="skill-tag">CSS3</span>
+                        <span class="skill-tag">SCSS</span>
+                        <span class="skill-tag">Astro</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Backend</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">FastAPI</span>
+                        <span class="skill-tag">Express</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>AI & ML</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">TensorFlow</span>
+                        <span class="skill-tag">PyTorch</span>
+                        <span class="skill-tag">Pandas</span>
+                        <span class="skill-tag">Scikit-learn</span>
+                        <span class="skill-tag">NLTK</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Tools & Others</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">Vite</span>
+                        <span class="skill-tag">Tailwind CSS</span>
+                        <span class="skill-tag">PostCSS</span>
+                        <span class="skill-tag">Docker</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <section id="skills" class="skills">
+        <h2 class="section-title">Skills</h2>
+
+        <div class="skills-slider">
+
+            <div class="skill-box">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg">
+            <p>React</p>
+            </div>
+
+            <div class="skill-box">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg">
+            <p>JavaScript</p>
+            </div>
+
+            <div class="skill-box">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg">
+            <p>HTML</p>
+            </div>
+
+            <div class="skill-box">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg">
+            <p>CSS</p>
+            </div>
+
+            <div class="skill-box">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg">
+            <p>Node</p>
+            </div>
+
+            <div class="skill-box">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg">
+            <p>Python</p>
+            </div>
+
+            <div class="skill-box">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg">
+            <p>Git</p>
+            </div>
+
+            <div class="skill-box">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg">
+                <p>C++</p>
+            </div>
+
+            <div class="skill-box">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg">
+                <p>React Native</p>
+            </div>
+
+            <div class="skill-box">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg">
+            <p>Firebase</p>
+            </div>
+
+            <div class="skill-box">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg">
+                <p>MySQL</p>
+            </div>
+
+            <div class="skill-box">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg">
+                <p>PHP</p>
+            </div>
+
+            <div class="skill-box">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg">
+                <p>SCSS</p>
+            </div>
+
+            <div class="skill-box">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wordpress/wordpress-plain.svg">
+                <p>WordPress</p>
+            </div>
+
+        </div>
+
+        </div>
+    </section>
+    
+   
+<section id="projects" class="timeline-section">
+  <div class="container">
+    <h2 class="section-title">Work & Experience</h2>
+
+    <div class="timeline">
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        
+        <div class="timeline-content">
+          <h3>Heart Disease Prediction</h3>
+          <span>2022–2023</span>
+          <p>ML model using clinical data, preprocessing and evaluation.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3>Software Engineer — QBurst</h3>
+          <span>2023 - 2025</span>
+          <p>Worked on 300 websites, UI systems, performance optimization.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3>Current Work</h3>
+          <span>2025 - Present</span>
+          <p>E-commerce and stock prediction system.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
 </section>
 
-<section>
-  <h2>Skills</h2>
-  <ul>
-    <li>C++, JavaScript</li>
-    <li>HTML, CSS</li>
-    <li>DSA, Probability, Linear Algebra</li>
-  </ul>
-</section>
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <p class="contact-intro">
+                        I'm always open to discussing new projects, creative ideas, 
+                        or opportunities to be part of your vision. Let's connect!
+                    </p>
+                    <div class="contact-methods">
+                        <div class="contact-item">
+                            <h3>Email</h3>
+                            <p>saisayuj@gmail.com</p>
+                        </div>
+                        <div class="contact-item">
+                            <h3>Location</h3>
+                            <p>Available for remote work</p>
+                        </div>
+                        <div class="contact-item">
+                            <h3>Available</h3>
+                            <p>Open to freelance & full-time opportunities</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
 
-<section>
-  <h2>Projects</h2>
-  <p><b>ML Project:</b> Built a model (based on report work) solving XYZ problem.</p>
-</section>
-
-<section>
-  <h2>Achievements</h2>
-  <ul>
-    <li>GATE Rank: 616</li>
-    <li>3⭐ Competitive Programmer</li>
-  </ul>
-</section>
-
-<section>
-  <h2>Contact</h2>
-  <p>Email: yourmail@gmail.com</p>
-</section>
-
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Sayuj Sreeramdas. All rights reserved.</p>
+            <p>Building the future, one line of code at a time.</p>
+        </div>
+    </footer>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+    <script src="portfolio.js"></script>
 </body>
 </html>
